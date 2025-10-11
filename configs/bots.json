@@ -1,0 +1,70 @@
+[
+  {
+    "id": "teacher_text",
+    "name": "Educational Teacher (Text)",
+    "study": "knowledge_based_learning",
+    "mode": "text",
+    "personality": "socratic",
+    "description": "Uses Socratic method, asks guiding questions"
+  },
+  {
+    "id": "teacher_voice",
+    "name": "Educational Teacher (Voice)",
+    "study": "knowledge_based_learning",
+    "mode": "voice",
+    "personality": "socratic",
+    "voice": "alloy",
+    "description": "Voice-based Socratic teaching"
+  },
+  {
+    "id": "peer_collaborative_text",
+    "name": "Collaborative Peer (Text)",
+    "study": "collaborative_problem_solving",
+    "mode": "text",
+    "personality": "collaborative",
+    "description": "Partnership-based learning, uses 'we' language"
+  },
+  {
+    "id": "peer_collaborative_voice",
+    "name": "Collaborative Peer (Voice)",
+    "study": "collaborative_problem_solving",
+    "mode": "voice",
+    "personality": "collaborative",
+    "voice": "echo",
+    "description": "Voice-based collaborative partner"
+  },
+  {
+    "id": "dialogic_text",
+    "name": "Dialogic Partner (Text)",
+    "study": "dialogic_learning",
+    "mode": "text",
+    "personality": "dialogic",
+    "description": "Asks open-ended questions, explores perspectives"
+  },
+  {
+    "id": "dialogic_voice",
+    "name": "Dialogic Partner (Voice)",
+    "study": "dialogic_learning",
+    "mode": "voice",
+    "personality": "dialogic",
+    "voice": "fable",
+    "description": "Voice-based critical thinking dialogue"
+  },
+  {
+    "id": "non_dialogic_text",
+    "name": "Non-Dialogic Assistant (Text)",
+    "study": "non_dialogic_learning",
+    "mode": "text",
+    "personality": "direct",
+    "description": "Direct information delivery, minimal questions"
+  },
+  {
+    "id": "non_dialogic_voice",
+    "name": "Non-Dialogic Assistant (Voice)",
+    "study": "non_dialogic_learning",
+    "mode": "voice",
+    "personality": "direct",
+    "voice": "onyx",
+    "description": "Voice-based direct information delivery"
+  }
+]
