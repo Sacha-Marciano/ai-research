@@ -19,15 +19,22 @@ export interface BotInstructions {
   instructions: string | string[];
 }
 
+export interface ProcessedBotInstructions {
+  name: string;
+  voice?: string;
+  temperature: number;
+  instructions: string;
+}
+
 export function getAllBots(): Bot[] {
-  return bots;
+  return bots as Bot[];
 }
 
 export function getBotById(botId: string): Bot | undefined {
-  return bots.find(bot => bot.id === botId);
+  return (bots as Bot[]).find(bot => bot.id === botId);
 }
 
-export function getVoiceInstructions(botId: string): BotInstructions | undefined {
+export function getVoiceInstructions(botId: string): ProcessedBotInstructions | undefined {
   const config = (voiceInstructions as Record<string, BotInstructions>)[botId];
   
   if (!config) return undefined;
@@ -40,10 +47,13 @@ export function getVoiceInstructions(botId: string): BotInstructions | undefined
     };
   }
   
-  return config;
+  return {
+    ...config,
+    instructions: config.instructions
+  };
 }
 
-export function getTextInstructions(botId: string): BotInstructions | undefined {
+export function getTextInstructions(botId: string): ProcessedBotInstructions | undefined {
   const config = (textInstructions as Record<string, BotInstructions>)[botId];
   
   if (!config) return undefined;
@@ -56,6 +66,9 @@ export function getTextInstructions(botId: string): BotInstructions | undefined 
     };
   }
   
-  return config;
+  return {
+    ...config,
+    instructions: config.instructions
+  };
 }
 

@@ -78,7 +78,7 @@ export async function POST(req: NextRequest) {
       .limit(20);
     
     const conversationHistory = messages.map(msg => ({
-      role: msg.role === 'USER' ? 'user' : 'assistant',
+      role: msg.role === 'USER' ? ('user' as const) : ('assistant' as const),
       content: msg.content,
     }));
     
@@ -86,7 +86,7 @@ export async function POST(req: NextRequest) {
     const completion = await openai.chat.completions.create({
       model: 'gpt-4o-mini',
       messages: [
-        { role: 'system', content: botInstructions.instructions },
+        { role: 'system' as const, content: botInstructions.instructions },
         ...conversationHistory,
       ],
       temperature: botInstructions.temperature,
